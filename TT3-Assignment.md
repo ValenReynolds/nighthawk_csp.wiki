@@ -9,3 +9,9 @@
 * HACK #5 Validated email/password on login page. Print error to console if "Invalid username and/or password"
 * HACK #6 Validated email, check for duplicate email on sign up page. Print error to console "Email already in user by another registered user "
 * HACK #7 Validated passwords match on create login page. Print error to console "Please provide matching passwords"
+
+### Future Work
+
+* Display logged in User on top of CRUD Page
+* Add Login/Logout to navbar(grey or phase one out)
+* Add lock symbol to menu items when running as anonymous
