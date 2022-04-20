@@ -19,9 +19,11 @@
 * Navbar grey options that do not apply with .css and javascript (hard!)
 * Add lock symbol to menu items when running as anonymous (more hard javascript and .css / html )
 
-## Commits
-I am not using pull requests. Commits are made to master directly from my windows laptop or slow school laptop 
-Hope this is ok?
 
-https://github.com/ValenReynolds/nighthawk_csp/commits/master 
+## Review Tickets
+### A bunch of reviews got deleted by mistake
+
+[Week 3](https://github.com/ValenReynolds/Valen-Tri-3-Work/issues/1)
+
+[Week 4](https://github.com/ValenReynolds/Valen-Tri-3-Work/issues/2)
 
